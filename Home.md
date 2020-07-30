@@ -1,7 +1,7 @@
 Welcome to the devroastproject wiki!
 
 
-Helpful Course Materials
+Helpful Materials
 
 Git and GitHub
 https://nvie.com/posts/a-successful-git-branching-model/
